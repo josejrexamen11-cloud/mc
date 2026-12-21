@@ -90,7 +90,7 @@ class MainActivity : Activity() {
         }
     }
 
-    private class NativeRenderer : Renderer {
+    private class NativeRenderer : GLSurfaceView.Renderer {
         override fun onSurfaceCreated(
             gl: javax.microedition.khronos.opengles.GL10?,
             config: javax.microedition.khronos.egl.EGLConfig?
